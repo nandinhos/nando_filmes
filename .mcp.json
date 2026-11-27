@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "flow": {
+      "command": "/usr/local/bin/node",
+      "args": [
+        "/home/nandodev/flow-mcp/dist/index.js"
+      ]
+    }
+  }
+}
