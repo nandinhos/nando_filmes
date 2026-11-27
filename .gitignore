@@ -1,0 +1,12 @@
+# Mídia pesada gerada localmente (não versionar no Git)
+filmes/**/clips/*.mp4
+filmes/**/output/*.mp4
+filmes/**/audio/*.wav
+filmes/**/audio/*.mp3
+filmes/**/assets/*.png
+filmes/**/assets/*.jpg
+*.zip
+
+# Sistema e dependências
+.DS_Store
+node_modules/
