@@ -10,11 +10,14 @@ Ao iniciar qualquer sessão para criar, revisar ou continuar um filme:
 3. Leia [config/production-guide.md](config/production-guide.md) — contém regras empíricas do `flow-mcp` (Character Lock, anti-padrões, prompts em inglês, montagem e áudio).
 4. Use [templates/HISTORIA.template.md](templates/HISTORIA.template.md) como molde obrigatório para todo novo filme.
 
-## 2. Organização por Filme
+## 2. Organização por Filme (Público vs. Privado)
 
-Todo filme vive isolado em `filmes/<slug-curto>/`:
+- `filmes/<slug-curto>/`: Filmes modelo/inspiração públicos para a comunidade dev (versionados sem arquivos de mídia pesada).
+- `meus-filmes/<slug-curto>/`: Projetos pessoais/privados do usuário (**totalmente ignorados no `.gitignore`**; só sobem para o Git se o usuário mover ou autorizar explicitamente).
+
+Todo filme segue a mesma estrutura interna:
 - `HISTORIA.md`: fonte única da verdade (roteiro, personagem fixa, prompts em inglês, estado de cada plano e registro de continuidade).
-- `assets/`: imagens de referência, retrato do personagem, frame inicial e últimos frames extraídos.
+- `assets/`: imagens de referência (`assets/referencias/`), retrato do personagem, frame inicial e últimos frames extraídos.
 - `clips/`: clipes individuais gerados (`plano-01.mp4`, `plano-02.mp4`, etc.).
 - `audio/`: narrações gravadas e trilha sonora opcional (`musica.mp3` / `trilha.wav`).
 - `output/`: filme montado final (`<slug>-final.mp4`).

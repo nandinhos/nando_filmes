@@ -18,13 +18,14 @@ nando_filmes/
 │   └── HISTORIA.template.md     # Template padrão de roteiro e estado de continuidade
 ├── docs/
 │   └── referencias/             # Análises e referências externas
-└── filmes/
-    └── <slug-do-filme>/
-        ├── HISTORIA.md          # Roteiro, trava de personagem, prompts e status de cada plano
-        ├── assets/              # Imagens iniciais, frames de continuidade e trilha opcional
-        ├── clips/               # Clipes de 10s gerados por plano
-        ├── audio/               # Faixas de narração
-        └── output/              # Vídeo final montado (.mp4)
+├── filmes/                      # Filmes modelo / vitrine pública para a comunidade dev
+│   └── <slug-do-filme>/
+│       ├── HISTORIA.md          # Roteiro, trava de personagem, prompts e status de cada plano
+│       ├── assets/              # Imagens iniciais, frames de continuidade e trilha opcional
+│       ├── clips/               # Clipes de 10s gerados por plano
+│       ├── audio/               # Faixas de narração
+│       └── output/              # Vídeo final montado (.mp4)
+└── meus-filmes/                 # Projetos pessoais/privados (ignorado no .gitignore)
 ```
 
 ## Como Usar

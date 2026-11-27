@@ -1,3 +1,6 @@
+# Projetos privados do usuário (não sobem para o repositório, salvo inclusão explícita)
+meus-filmes/
+
 # Mídia pesada gerada localmente (não versionar no Git)
 filmes/**/clips/*.mp4
 filmes/**/output/*.mp4
